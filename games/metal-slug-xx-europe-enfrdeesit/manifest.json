@@ -1,0 +1,110 @@
+{
+  "name": "Metal Slug XX (Europe) (EnFrDeEsIt)",
+  "system": "psp",
+  "file": "metal-slug-xx-europe-enfrdeesit.zip",
+  "size": 204262799,
+  "md5": "9ee1b1a4a6ff045df88e04446765bda9",
+  "partSize": 10485760,
+  "parts": [
+    {
+      "name": "metal-slug-xx-europe-enfrdeesit.zip.part000",
+      "size": 10485760,
+      "md5": "2c1e0d73ec4e603af6b4cd9cb6236383"
+    },
+    {
+      "name": "metal-slug-xx-europe-enfrdeesit.zip.part001",
+      "size": 10485760,
+      "md5": "46dd197d23796af9ba3dd23e8b2d31e7"
+    },
+    {
+      "name": "metal-slug-xx-europe-enfrdeesit.zip.part002",
+      "size": 10485760,
+      "md5": "ce96a0903d3405ecd7ba1a039d0ad756"
+    },
+    {
+      "name": "metal-slug-xx-europe-enfrdeesit.zip.part003",
+      "size": 10485760,
+      "md5": "422687aabf4ea13fd09d6c32309ed499"
+    },
+    {
+      "name": "metal-slug-xx-europe-enfrdeesit.zip.part004",
+      "size": 10485760,
+      "md5": "ce01fed0f4403c6aa2fa9964644a049c"
+    },
+    {
+      "name": "metal-slug-xx-europe-enfrdeesit.zip.part005",
+      "size": 10485760,
+      "md5": "97340fa8e4406cda578b4f28c0a0241a"
+    },
+    {
+      "name": "metal-slug-xx-europe-enfrdeesit.zip.part006",
+      "size": 10485760,
+      "md5": "6ebc52cee1904e31083518ba4a373b0c"
+    },
+    {
+      "name": "metal-slug-xx-europe-enfrdeesit.zip.part007",
+      "size": 10485760,
+      "md5": "fa78e75d5fe008bb745369c4972bd1da"
+    },
+    {
+      "name": "metal-slug-xx-europe-enfrdeesit.zip.part008",
+      "size": 10485760,
+      "md5": "f0b9addfc1964aae49fdb10fdddeebc0"
+    },
+    {
+      "name": "metal-slug-xx-europe-enfrdeesit.zip.part009",
+      "size": 10485760,
+      "md5": "f96b142be6ce4279bbd9f3b9f5b4801f"
+    },
+    {
+      "name": "metal-slug-xx-europe-enfrdeesit.zip.part010",
+      "size": 10485760,
+      "md5": "930e796edbd7e0f5dfff76b8a45b904b"
+    },
+    {
+      "name": "metal-slug-xx-europe-enfrdeesit.zip.part011",
+      "size": 10485760,
+      "md5": "ba336ffcfb617f5960934148c7ab85c3"
+    },
+    {
+      "name": "metal-slug-xx-europe-enfrdeesit.zip.part012",
+      "size": 10485760,
+      "md5": "2713a1773bd9ee0ac3c78f4d4212552b"
+    },
+    {
+      "name": "metal-slug-xx-europe-enfrdeesit.zip.part013",
+      "size": 10485760,
+      "md5": "4f8a8b857d7ac34eb366fe01ce9bc04b"
+    },
+    {
+      "name": "metal-slug-xx-europe-enfrdeesit.zip.part014",
+      "size": 10485760,
+      "md5": "36e7b2499eecb6d8ecd3f8f810364f7e"
+    },
+    {
+      "name": "metal-slug-xx-europe-enfrdeesit.zip.part015",
+      "size": 10485760,
+      "md5": "ec533d2ae42bee30d356e61ed9e649c7"
+    },
+    {
+      "name": "metal-slug-xx-europe-enfrdeesit.zip.part016",
+      "size": 10485760,
+      "md5": "2af3b2ce8bc936f1864336b57dfa3a8c"
+    },
+    {
+      "name": "metal-slug-xx-europe-enfrdeesit.zip.part017",
+      "size": 10485760,
+      "md5": "91054722670bc4c3c761ffca173bcba6"
+    },
+    {
+      "name": "metal-slug-xx-europe-enfrdeesit.zip.part018",
+      "size": 10485760,
+      "md5": "e38f846c4ff0690f82dca879c6fe4742"
+    },
+    {
+      "name": "metal-slug-xx-europe-enfrdeesit.zip.part019",
+      "size": 5033359,
+      "md5": "71fc2fcb55d63450f148683fd165ebab"
+    }
+  ]
+}
